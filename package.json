@@ -1,0 +1,10 @@
+{
+  "name": "st-language",
+  "version": "1.0.0",
+  "description": "ST Programming Language",
+  "main": "st.js",
+  "bin": {
+    "st": "./bin/st.js"
+  },
+  "type": "commonjs"
+}
